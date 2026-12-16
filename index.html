@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notre Boutique d'Outils - OutiShop</title>
+    <!-- Liens vers Bootstrap Local et CDN -->
+    <link rel="stylesheet" href="Boostrap/css/bootstrap.min.css">
+    <!-- Intégration de FontAwesome pour vos icônes -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    
+    <style>
+        .social-btn-fb { background-color: #1877f2; color: white; }
+        .social-btn-fb:hover { background-color: #145dbf; color: white; }
+        .social-btn-wa { background-color: #25d366; color: white; }
+        .social-btn-wa:hover { background-color: #1ebd57; color: white; }
+        .map-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; }
+        .map-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+        .product-card-img { height: 250px; object-fit: cover; }
+    </style>
+</head>
+<body class="bg-light">
+
+    <!-- Logo Section -->
+    <div class="container mt-4">
+        <div class="d-inline-flex align-items-center bg-dark text-white px-4 py-2 rounded-4 shadow-sm">
+            <div class="bg-primary text-white rounded-3 d-flex align-items-center justify-content-center" style="width: 45px; height: 45px;">
+                <i class="fa-solid fa-screwdriver-wrench fa-lg"></i>
+            </div>
+            <div class="ms-2">
+                <img src="icon/icon2.png" alt="Illustration OutiShop" style="height: 45px; width: auto; object-fit: cover;" class="rounded-3" onerror="this.style.display='none'">
+            </div>
+            <div class="ms-3 text-start">
+                <h3 class="fw-black m-0 tracking-wide text-uppercase fs-4" style="letter-spacing: 1px;">Outi<span class="text-primary">Shop</span></h3>
+                <small class="text-white-50 text-uppercase d-block" style="font-size: 10px; letter-spacing: 2px;">Qualité Pro</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-dark bg-dark my-4">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🔧 OutiShop</a>
+        </div>
+    </nav>
+
+    <!-- Products Section -->
+    <div class="container mb-5">
+        <h1 class="mb-4">Tous nos Produits</h1>
+        <div class="row">
+            
+            <!-- ========================================================================= -->
+            <!-- 🛠️ DEBUT DE LA ZONE PRODUIT : MODIFIEZ OU COPIEZ-COLLEZ LES BLOCS CI-DESSOUS -->
+            <!-- ========================================================================= -->
+
+            <!-- PRODUIT 1 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0" style="border-radius: 12px; overflow: hidden;">
+                    <!-- Modifiez l'image ici -->
+                    <img src="images/images (1).jfif" class="card-img-top product-card-img" alt="Perceuse" onerror="this.src='https://placehold.co'">
+                    <div class="card-body d-flex flex-column p-4">
+                        <!-- Modifiez le Titre ici -->
+                        <h5 class="card-title fw-bold text-dark">Perceuse à Percussion Pro</h5>
+                        <!-- Modifiez la Description ici -->
+                        <p class="card-text text-muted flex-grow-1 small">Puissance de 850W avec variateur de vitesse électronique, idéale pour le béton et le métal.</p>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <!-- Modifiez le Prix manuellement ici -->
+                            <span class="badge bg-success fs-5 px-3 py-2" style="border-radius: 8px;">750 000 FG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUIT 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0" style="border-radius: 12px; overflow: hidden;">
+                    <img src="images/images (2).jfif" class="card-img-top product-card-img" alt="Coffret de douilles" onerror="this.src='https://placehold.co'">
+                    <div class="card-body d-flex flex-column p-4">
+                        <h5 class="card-title fw-bold text-dark">Coffret de Douilles 120 Pièces</h5>
+                        <p class="card-text text-muted flex-grow-1 small">Acier Chrome-Vanadium haute résistance, cliquets réversibles étanches.</p>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <span class="badge bg-success fs-5 px-3 py-2" style="border-radius: 8px;">1 200 000 FG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUIT 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0" style="border-radius: 12px; overflow: hidden;">
+                    <img src="images/images (3).jfif" class="card-img-top product-card-img" alt="Meuleuse" onerror="this.src='https://placehold.co'">
+                    <div class="card-body d-flex flex-column p-4">
+                        <h5 class="card-title fw-bold text-dark">Meuleuse d'Angle 125mm</h5>
+                        <p class="card-text text-muted flex-grow-1 small">Poignée anti-vibration et carter de protection orientable sans outil.</p>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <span class="badge bg-success fs-5 px-3 py-2" style="border-radius: 8px;">620 000 FG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+                        <!-- PRODUIT 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0" style="border-radius: 12px; overflow: hidden;">
+                    <img src="images/images (4).jfif" class="card-img-top product-card-img" alt="Meuleuse" onerror="this.src='https://placehold.co'">
+                    <div class="card-body d-flex flex-column p-4">
+                        <h5 class="card-title fw-bold text-dark">Meuleuse d'Angle 125mm</h5>
+                        <p class="card-text text-muted flex-grow-1 small">Poignée anti-vibration et carter de protection orientable sans outil.</p>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <span class="badge bg-success fs-5 px-3 py-2" style="border-radius: 8px;">620 000 FG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+                        <!-- PRODUIT 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0" style="border-radius: 12px; overflow: hidden;">
+                    <img src="images/images (5).jfif" class="card-img-top product-card-img" alt="Meuleuse" onerror="this.src='https://placehold.co'">
+                    <div class="card-body d-flex flex-column p-4">
+                        <h5 class="card-title fw-bold text-dark">Meuleuse d'Angle 125mm</h5>
+                        <p class="card-text text-muted flex-grow-1 small">Poignée anti-vibration et carter de protection orientable sans outil.</p>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <span class="badge bg-success fs-5 px-3 py-2" style="border-radius: 8px;">620 000 FG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+                    <!-- PRODUIT 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0" style="border-radius: 12px; overflow: hidden;">
+                    <img src="images/images.jfif" class="card-img-top product-card-img" alt="Meuleuse" onerror="this.src='https://placehold.co'">
+                    <div class="card-body d-flex flex-column p-4">
+                        <h5 class="card-title fw-bold text-dark">Meuleuse d'Angle 125mm</h5>
+                        <p class="card-text text-muted flex-grow-1 small">Poignée anti-vibration et carter de protection orientable sans outil.</p>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <span class="badge bg-success fs-5 px-3 py-2" style="border-radius: 8px;">620 000 FG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUIT 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0" style="border-radius: 12px; overflow: hidden;">
+                    <video src="images/WIN_20261030_16_05_32_Pro.mp4" controls="controls"></video>
+                    <div class="card-body d-flex flex-column p-4">
+                        <h5 class="card-title fw-bold text-dark">Meuleuse d'Angle 125mm</h5>
+                        <p class="card-text text-muted flex-grow-1 small">Poignée anti-vibration et carter de protection orientable sans outil.</p>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <span class="badge bg-success fs-5 px-3 py-2" style="border-radius: 8px;">620 000 FG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 💡 CONSEIL : Pour ajouter un PRODUIT 4, copiez-collez simplement l'un des blocs ci-dessus juste sous cette ligne -->
+
+            <!-- ========================================================================= -->
+            <!-- 🛠️ FIN DE LA ZONE PRODUIT -->
+            <!-- ========================================================================= -->
+
+        </div>
+    </div>
+
+    <!-- Contact & Map Section -->
+    <div class="container my-5">
+        <div class="row g-4 justify-content-center">
+            <div class="col-lg-6">
+                <div class="card h-100 shadow-sm border-0 p-4">
+                    <div class="card-body">
+                        <h1 class="card-title fw-bold text-primary mb-3">OutiShop Entreprise</h1>
+                        <p class="card-text text-muted mb-4 fs-5">Bienvenue chez OutiShop. Nous sommes spécialisés dans l'accompagnement de nos clients vers l'excellence. Grâce à notre expertise et notre équipe passionnée, nous réalisons vos projets sur mesure avec un haut niveau de qualité.</p>
+                        <hr class="my-4">
+                        <h5 class="fw-bold mb-3">Nos Coordonnées</h5>
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="bg-primary-subtle text-primary rounded p-2 me-3"><i class="fa-solid fa-phone fa-lg"></i></div>
+                            <div>
+                                <small class="text-muted d-block">Téléphone</small>
+                                <a href="tel:+224600000000" class="text-decoration-none fw-semibold text-dark">+224 600 00 00 00</a>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="bg-primary-subtle text-primary rounded p-2 me-3"><i class="fa-solid fa-envelope fa-lg"></i></div>
+                            <div>
+                                <small class="text-muted d-block">Email</small>
+                                <a href="mailto:contact@entreprise.com" class="text-decoration-none fw-semibold text-dark">contact@entreprise.com</a>
+                            </div>
+                        </div>
+                        <h5 class="fw-bold mb-3">Suivez-nous / Contactez-nous</h5>
+                        <div class="d-grid gap-2 d-md-flex">
+                            <a href="https://facebook.com" target="_blank" class="btn social-btn-fb px-4 py-2 fw-semibold"><i class="fa-brands fa-facebook-f me-2"></i> Facebook</a>
+                            <a href="https://wa.me" target="_blank" class="btn social-btn-wa px-4 py-2 fw-semibold"><i class="fa-brands fa-whatsapp me-2"></i> WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card h-100 shadow-sm border-0 overflow-hidden">
+                    <div class="card-header bg-white border-0 pt-4 px-4 pb-0"><h5 class="card-title fw-bold m-0"><i class="fa-solid fa-location-dot text-danger me-2"></i> Notre Localisation</h5></div>
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <p class="text-muted small mb-3">Retrouvez-nous facilement dans nos locaux ou planifiez votre itinéraire.</p>
+                        <div class="map-container rounded shadow-sm border">
+                            <iframe src="https://google.com" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-0">&copy; 2026 OutiShop - Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
